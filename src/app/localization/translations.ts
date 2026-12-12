@@ -257,6 +257,14 @@ export const Localizations = [
         tr: 'Casusluk',
         br: 'Espionagem',
     }),
+    new I18nValue('Travel', {
+        en: 'Travel',
+        fr: 'Voyage',
+        es: 'Viaje',
+        de: 'Reise',
+        tr: 'Seyahat',
+        br: 'Viagem',
+    }),
     new I18nValue('Harvest', {
         en: 'Harvest',
         fr: 'Recyclage',

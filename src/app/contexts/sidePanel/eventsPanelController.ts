@@ -969,7 +969,6 @@ export class EventsPanelController extends TabRelatedController {
                     ownership = Localizator.Translate('Friendly');
                     ownershipClass = 'event-friendly';
                 }
-
                 break;
             case MissionType.AcsDefend:
                 missionTypeName = Localizator.Translate('AcsDefend');
@@ -994,6 +993,11 @@ export class EventsPanelController extends TabRelatedController {
                 missionTypeName = Localizator.Translate('Expedition');
                 missionTypeIcon = 'explore';
                 classes.push('event-expedition');
+                break;
+            case MissionType.Travel:
+                missionTypeName = Localizator.Translate('Travel');
+                missionTypeIcon = 'multiple_airports';
+                classes.push('event-travel');
                 break;
             case MissionType.Exploration:
                 missionTypeName = Localizator.Translate('Exploration');
@@ -1027,7 +1031,7 @@ export class EventsPanelController extends TabRelatedController {
                 break;
             default:
                 missionTypeName = Localizator.Translate('Unknown');
-                missionTypeIcon = 'scatter_plot';
+                missionTypeIcon = 'question_mark';
                 break;
         }
 

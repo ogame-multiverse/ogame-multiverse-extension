@@ -445,9 +445,8 @@ export class OgameDomParser {
      * recycler returning to a moon after a harvest, etc.).
      */
     private static IsGhostEvent(missionType: MissionType, isOwnFleet: boolean, isReturn: boolean, origin: Position, destination: Position, fleet: Fleet | undefined, cargo: Resources | undefined): boolean {
-        if (missionType === MissionType.Spy) {
+        if (missionType === MissionType.Travel) {
             return isOwnFleet
-                && !Fleet.IsOnlyComposedOf(fleet, ShipType.EspionageProbe)
                 && ((!isReturn && origin?.Type === PositionType.Moon && destination?.Coordinates?.Position === 16) || (isReturn && destination?.Type === PositionType.Moon && origin?.Coordinates?.Position === 16));
         }
         else if (missionType === MissionType.Harvest) {
