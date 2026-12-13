@@ -27,8 +27,6 @@ export interface FleetEventFilterGroup {
 
 /** Rows of the filters matrix. MissionType.Unknown is deliberately absent: such events are always shown. */
 export const FLEET_EVENT_FILTER_GROUPS: FleetEventFilterGroup[] = [
-    // Ungrouped
-    { key: 'Expedition', labelKey: 'Expedition', missionTypes: [MissionType.Expedition], ownerships: ['own'] },
     // Military
     { key: 'Attack', labelKey: 'Attack', missionTypes: [MissionType.Attack, MissionType.AcsAttack], ownerships: ['own', 'hostile'], category: 'military' },
     { key: 'Spy', labelKey: 'Spy', missionTypes: [MissionType.Spy], ownerships: ['own', 'hostile'], category: 'military' },
@@ -38,6 +36,8 @@ export const FLEET_EVENT_FILTER_GROUPS: FleetEventFilterGroup[] = [
     // Civil
     { key: 'Transport', labelKey: 'Transport', missionTypes: [MissionType.Transport], ownerships: ['own', 'friendly'], category: 'civil' },
     { key: 'Deployment', labelKey: 'Deployment', missionTypes: [MissionType.Deployment], ownerships: ['own'], category: 'civil' },
+    { key: 'Expedition', labelKey: 'Expedition', missionTypes: [MissionType.Expedition], ownerships: ['own'], category: 'civil' },
+    { key: 'Travel', labelKey: 'Travel', missionTypes: [MissionType.Travel], ownerships: ['own'], category: 'civil' },
     { key: 'Harvest', labelKey: 'Harvest', missionTypes: [MissionType.Harvest], ownerships: ['own'], category: 'civil' },
     { key: 'Colonisation', labelKey: 'Colonisation', missionTypes: [MissionType.Colonisation], ownerships: ['own'], category: 'civil' },
     { key: 'Exploration', labelKey: 'Exploration', missionTypes: [MissionType.Exploration], ownerships: ['friendly'], category: 'civil' },

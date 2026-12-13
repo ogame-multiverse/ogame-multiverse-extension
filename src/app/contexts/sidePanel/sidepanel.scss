@@ -335,11 +335,11 @@ body {
         }
 
         &:not(.event-ghost) {
-            @include apply-mission-colors(( ('spy', 'missile-attack', 'attack', 'acs-attack', 'moon-destruction', 'acs-defend'): $ogm-color-yellow, ('transport', 'deployment', 'colonisation'): $ogm-color-green, ('expedition'): $ogm-color-blue, ('anomaly-encounter'): $ogm-color-pink, ('exploration', 'recycle'): $ogm-color-brown ));
+            @include apply-mission-colors(( ('spy', 'missile-attack', 'attack', 'acs-attack', 'moon-destruction', 'acs-defend'): $ogm-color-yellow, ('transport', 'deployment', 'colonisation', 'travel'): $ogm-color-green, ('expedition'): $ogm-color-blue, ('anomaly-encounter'): $ogm-color-pink, ('exploration', 'recycle'): $ogm-color-brown ));
         }
 
         &.event-ghost {
-            @include apply-mission-colors(( ('spy'): $ogm-color-yellow, ('deployment', 'colonisation'): $ogm-color-green, ('recycle'): $ogm-color-brown ), $apply-all: false);
+            @include apply-mission-colors(( ('spy'): $ogm-color-yellow, ('deployment', 'colonisation', 'travel'): $ogm-color-green, ('recycle'): $ogm-color-brown ), $apply-all: false);
 
             .event-icon-badge {
                 color: $ogm-color-light-purple;
