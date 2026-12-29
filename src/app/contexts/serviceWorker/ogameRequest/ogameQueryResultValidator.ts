@@ -6,6 +6,11 @@ export class OgameQueryResultValidator {
         return result.AccountInfoFetched || result.LifeformBonusesFetched || result.TechQuantitiesFetched || result.ImportExportFetched;
     }
 
+
+    public static HasAnyValidData(result: OgameQueryResult): boolean {
+        return result.AccountInfoValid || result.LifeformBonusesValid || result.TechQuantitiesValid || result.ImportExportValid;
+    }
+
     public static IsAccountInfoValid(result: OgameQueryResult): boolean {
         return this.IsObjectWithProperties(result?.AccountInfo, ['playerId', 'playerName', 'planets', 'researches', 'spaceObjects', 'species']);
     }
