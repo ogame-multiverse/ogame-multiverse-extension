@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.4.0.2] - 2026-12-30
+
+### Added
+- Support for items that were not yet referenced (expedition and fleet slots)
+### Fixed
+- Fixed a bug that caused an excessive number of calls to the LifeformBonuses API when the API returned an invalid response (specifically, when the user has not developed any lifeform research).
+
 
 ## [1.4.0.1] - 2026-12-13
 

@@ -162,6 +162,7 @@ export const BUFF_TYPES: Readonly<Record<string, { scope: BuffScope, type: BuffT
     '540410439514ac09363c5c47cf47117a8b8ae79a': { scope: BuffScope.Account, type: BuffType.ExpeditionSlot, bonus: 3 }, // Gold Expedition Slots - 90d
     '9336b9f29d36e3f69b0619c9523d8bec5e09ab8e': { scope: BuffScope.Account, type: BuffType.ExpeditionSlot, bonus: 3 }, // Gold Expedition Slots - 7d
     'fd7d35e73d0e09e83e30812b738ef966ea9ef790': { scope: BuffScope.Account, type: BuffType.ExpeditionSlot, bonus: 3 }, // Gold Expedition Slots - 30d
+    '49951fe0713f63e741fc4bb03260f513095b9033': { scope: BuffScope.Account, type: BuffType.ExpeditionSlot, bonus: 4 }, // Platinum Expedition Slots - 7d
     '0684c6a5a42acbb3cd134913d421fc28dae6b90d': { scope: BuffScope.Account, type: BuffType.FleetSlot, bonus: 2 }, // Bronze Fleet Slots - 7d
     '94a28491b6fd85003f1cb151e88dde106f1d7596': { scope: BuffScope.Account, type: BuffType.FleetSlot, bonus: 2 }, // Bronze Fleet Slots - 30d
     'bb47add58876240199a18ddacc2db07789be1934': { scope: BuffScope.Account, type: BuffType.FleetSlot, bonus: 2 }, // Bronze Fleet Slots - 90d
